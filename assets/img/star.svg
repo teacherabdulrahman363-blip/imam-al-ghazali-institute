@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <rect width="120" height="120" fill="#F7F2E7"/>
+  <rect x="22" y="22" width="76" height="76" fill="none" stroke="#0B2E23" stroke-width="4"/>
+  <path d="M60 6.3 L113.7 60 L60 113.7 L6.3 60 Z" fill="none" stroke="#0B2E23" stroke-width="4"/>
+  <text x="60" y="63" text-anchor="middle" dominant-baseline="middle" font-family="Georgia, serif" font-size="40" fill="#B08D3F">G</text>
+</svg>
