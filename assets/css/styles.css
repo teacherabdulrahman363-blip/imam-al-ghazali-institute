@@ -535,11 +535,9 @@ h3 {
   list-style: none;
 }
 .levels li {
-  display: grid;
-  grid-template-columns: 1.35rem minmax(0, 1fr);
-  gap: 0.6rem;
-  align-items: baseline;
+  position: relative;
   padding-block: 0.7rem;
+  padding-left: 1.95rem;
   border-top: 1px solid var(--hairline);
   font-size: 0.9375rem;
   line-height: 1.5;
@@ -549,10 +547,13 @@ h3 {
 .levels li::before {
   counter-increment: level;
   content: counter(level);
+  position: absolute;
+  left: 0;
+  top: 0.7rem;
   font-family: var(--serif);
   font-size: 1rem;
   font-weight: 500;
-  line-height: 1.45;
+  line-height: 1.4rem;
   color: var(--gold);
 }
 @media (min-width: 820px) {
