@@ -497,6 +497,68 @@ h3 {
   .footer-copy { grid-column: 1 / -1; padding-top: 1.25rem; border-top: 1px solid var(--hairline-light); }
 }
 
+/* Header with the longer nav: keep the brand on one line between the
+   desktop breakpoint and the point where the full gap fits. */
+@media (min-width: 900px) and (max-width: 1149px) {
+  .nav { gap: 1.15rem; }
+}
+
+/* Instructor */
+.instructor-mark {
+  width: 52px;
+  height: 52px;
+  margin-top: 2rem;
+  color: var(--gold);
+}
+
+/* Learning pathways */
+.pathways-grid {
+  display: grid;
+  gap: clamp(1.75rem, 4vw, 2.5rem);
+  margin-top: clamp(2rem, 5vw, 3rem);
+}
+.pathway {
+  display: grid;
+  align-content: start;
+  gap: 1.1rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--gold-line);
+}
+.pathway-head { display: grid; gap: 0.35rem; }
+.pathway-head h3 { font-size: 1.1875rem; }
+.levels {
+  counter-reset: level;
+  display: grid;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.levels li {
+  display: grid;
+  grid-template-columns: 1.35rem minmax(0, 1fr);
+  gap: 0.6rem;
+  align-items: baseline;
+  padding-block: 0.7rem;
+  border-top: 1px solid var(--hairline);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+.levels li:first-child { border-top: 0; }
+.levels li::before {
+  counter-increment: level;
+  content: counter(level);
+  font-family: var(--serif);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--gold);
+}
+@media (min-width: 820px) {
+  .pathways-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
 /* Motion */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
